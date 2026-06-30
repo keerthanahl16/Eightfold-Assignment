@@ -1,0 +1,19 @@
+Keerthana H L
+
+Software Engineer
+
+Email: keerthanahl898@gmail.com
+
+Phone: +91 9876543210
+
+Skills:
+Python
+Machine Learning
+SQL
+React
+
+Experience:
+Software Engineer at Google
+
+Education:
+B.Tech Computer Science

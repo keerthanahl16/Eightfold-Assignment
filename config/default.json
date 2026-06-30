@@ -1,0 +1,14 @@
+{
+    "fields": [
+        "candidate_id",
+        "full_name",
+        "emails",
+        "phones",
+        "skills",
+        "experience",
+        "education",
+        "github_repos",
+        "overall_confidence",
+        "provenance"
+    ]
+}

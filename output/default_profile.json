@@ -1,0 +1,99 @@
+{
+    "candidate_id": "daf14d9a-55a3-4833-8c8e-c942d432c349",
+    "full_name": "Keerthana H L",
+    "emails": [
+        "keerthanahl898@gmail.com"
+    ],
+    "phones": [
+        "+919876543210"
+    ],
+    "skills": [
+        {
+            "name": "Python",
+            "confidence": 0.8,
+            "sources": [
+                "github",
+                "resume"
+            ]
+        },
+        {
+            "name": "Machine Learning",
+            "confidence": 0.7,
+            "sources": [
+                "resume"
+            ]
+        },
+        {
+            "name": "SQL",
+            "confidence": 0.8,
+            "sources": [
+                "github",
+                "resume"
+            ]
+        },
+        {
+            "name": "React",
+            "confidence": 0.7,
+            "sources": [
+                "resume"
+            ]
+        },
+        {
+            "name": "JavaScript",
+            "confidence": 0.7,
+            "sources": [
+                "github"
+            ]
+        }
+    ],
+    "experience": "Software Engineer at Google",
+    "education": "B.Tech Computer Science",
+    "github_repos": 28,
+    "overall_confidence": 0.74,
+    "provenance": [
+        {
+            "field": "full_name",
+            "source": "csv",
+            "method": "exact_match"
+        },
+        {
+            "field": "emails",
+            "source": [
+                "csv",
+                "resume"
+            ],
+            "method": "deduplicated"
+        },
+        {
+            "field": "phones",
+            "source": [
+                "csv",
+                "resume"
+            ],
+            "method": "normalized"
+        },
+        {
+            "field": "skills",
+            "source": [
+                "resume",
+                "github"
+            ],
+            "method": "merged"
+        },
+        {
+            "field": "experience",
+            "source": "resume",
+            "method": "parsed"
+        },
+        {
+            "field": "education",
+            "source": "resume",
+            "method": "parsed"
+        },
+        {
+            "field": "github_repos",
+            "source": "github",
+            "method": "json"
+        }
+    ]
+}
